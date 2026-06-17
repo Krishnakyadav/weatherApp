@@ -15,6 +15,7 @@ const WeatherApp = () => {
     }
   };
   console.log(weather)
+  console.log(city)
 
   return (
     <div>
